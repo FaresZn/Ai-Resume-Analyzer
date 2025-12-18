@@ -14,6 +14,7 @@
       "~/*": ["app/*"]
     }
   },
+<<<<<<< HEAD
   "include": [
     "app/**/*",
     "vite.config.*",
@@ -21,4 +22,7 @@
     "**/*.tsx",
     "../Types/puter.d.ts"
   ]
+=======
+  "include": ["app/**/*", "vite.config.*", "**/*.ts", "**/*.tsx", "**/*.d.ts"]
+>>>>>>> 2fa58857ec5be71b8b29c2c6e0cf4a586139c047
 }
